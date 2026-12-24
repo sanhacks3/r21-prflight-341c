@@ -1,1 +1,1 @@
-Gude for the tool.
+Guide for the tool.
